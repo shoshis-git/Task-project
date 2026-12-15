@@ -18,7 +18,7 @@ Manual testing of the login and team-creation screens.
 | 7 | Teams | Spaces-only team name | Enter only spaces, click "Create team" | Error message, no team created | Pass |
 | 8 | Teams | Duplicate team name | Enter the name of an existing team, click "Create team" | Error message, no team created | **Fail** (Issue 1) |
 | 9 | Teams | Very long team name | Enter a name of 200 characters, click "Create team" | Error message, no team created | **Fail** (Issue 2) |
-| 10 | Teams | Double click on "Create team" | Enter a new name, quickly click "Create team" twice | Only one team is created | **Fail** (Issue 3) |
+| 10 | Teams | Double click on "Create team" | Enter a new name, quickly click "Create team" twice | Only one team is created | **Fail** (Issue 3) |Pass after fix (Issue 3)
 
 ## Issues found
 
@@ -56,3 +56,7 @@ There was no written requirements document. Issues 1 and 2 are therefore also op
 
 **Expected:** only one team is created
 **Actual:** two teams with the same name are created
+**Status:** fixed and retested 
+
+**Result:** 10 test cases – first run: 7 passed, 3 failed. After fixing Issue 3 and retesting: 8 passed, 2 failed
+
