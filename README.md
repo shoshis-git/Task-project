@@ -91,7 +91,8 @@ The backend uses SQLite for data persistence with support for:
 - Local development with file-based database
 - Cloud deployment with persistent storage on Render
 
-
+## Testing
+Manual test cases and issue reports: [TEST_CASES.md](TEST_CASES.md)
 
 ## 📝 Features by Module
 
