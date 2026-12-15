@@ -2,9 +2,9 @@
 
 Manual testing of the login and team-creation screens.
 
-**Environment:** [chrome], [windows]
+**Environment:** chrome, windows
 **Result:** 10 test cases – 7 passed, 3 failed
-
+**Result:** 10 test cases – first run: 7 passed, 3 failed. After fixing Issue 3 and retesting: 8 passed, 2 failed
 ## Test cases
 
 | # | Screen | Test case | Steps | Expected result | Status |
@@ -58,5 +58,5 @@ There was no written requirements document. Issues 1 and 2 are therefore also op
 **Actual:** two teams with the same name are created
 **Status:** fixed and retested 
 
-**Result:** 10 test cases – first run: 7 passed, 3 failed. After fixing Issue 3 and retesting: 8 passed, 2 failed
+
 
