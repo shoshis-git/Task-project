@@ -3,7 +3,9 @@
     <h1>הצוותים שלי</h1>
     <div class="create-team-box">
       <input [(ngModel)]="newTeamName" placeholder="שם הצוות החדש..." />
-      <button (click)="onCreateTeam()">+ צור צוות</button>
+      <button [disabled]="isCreating()" (click)="onCreateTeam()">
+        {{ isCreating() ? 'יוצר...' : '+ צור צוות' }}
+      </button>
     </div>
   </header>
   <div class="header-actions">

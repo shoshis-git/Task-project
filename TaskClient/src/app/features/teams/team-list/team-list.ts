@@ -16,6 +16,7 @@ export class TeamList {
   private teamService = inject(TeamService);
   private userService = inject(UserService);
 isLoading = signal(false);
+  isCreating = signal(false);
   allUsers = signal<User[]>([]);
   showUsersList = signal(false);
   teams = signal<Teams[]>([]);
@@ -54,6 +55,8 @@ isLoading = signal(false);
     });
   }
   onCreateTeam() {
+    if (this.isCreating()) return;
+
     if (!this.newTeamName.trim()) {
       Swal.fire({
         icon: 'warning',
@@ -64,8 +67,10 @@ isLoading = signal(false);
       return;
     }
 
+    this.isCreating.set(true);
     this.teamService.createTeam(this.newTeamName).subscribe({
       next: (newTeam) => {
+        this.isCreating.set(false);
         this.teams.update(prev => [...prev, newTeam]);
         this.newTeamName = '';
         Swal.fire({
@@ -78,6 +83,7 @@ isLoading = signal(false);
         });
       },
       error: () => {
+        this.isCreating.set(false);
         Swal.fire({
           icon: 'error',
           title: 'שגיאה',
